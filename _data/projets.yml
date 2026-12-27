@@ -1,0 +1,101 @@
+# Tous les projets du site. Pour en ajouter un : copier un bloc et changer le texte.
+# section : 1337 ou fssm    une : true = affiché aussi sur l'accueil
+# site : lien vers un site dédié (facultatif)    code : lien GitHub
+
+# ---------- 1337 ----------
+- section: "1337"
+  nom: "Libft"
+  code: https://github.com/ItsHaname/Common-Core/tree/main/libft
+  tech: [C]
+  fr: "Ma bibliothèque C : mémoire, chaînes et listes chaînées, recodées de zéro. Je la réutilise dans les projets suivants."
+  en: "My own C library: memory, strings and linked lists, rewritten from scratch. I reuse it in the next projects."
+- section: "1337"
+  nom: "ft_printf"
+  code: https://github.com/ItsHaname/My_printf
+  tech: [C]
+  fr: "La fonction printf recodée, pour maîtriser les fonctions variadiques en C."
+  en: "The printf function rewritten, to master variadic functions in C."
+- section: "1337"
+  nom: "get_next_line"
+  code: https://github.com/ItsHaname/get_next_line
+  tech: [C]
+  fr: "Lire un fichier ligne par ligne grâce à une variable statique. En bonus : plusieurs fichiers en même temps."
+  en: "Read a file line by line with a static variable. Bonus: several files at the same time."
+- section: "1337"
+  nom: "push_swap"
+  une: true
+  code: https://github.com/ItsHaname/push_swap
+  tech: [C]
+  fr: "Trier des nombres avec deux piles et 11 opérations. Quatre stratégies, dont une adaptative. En binôme."
+  en: "Sort numbers with two stacks and 11 operations. Four strategies, one of them adaptive. Pair project."
+- section: "1337"
+  nom: "Born2beroot"
+  une: true
+  site: https://itshaname.github.io/Born2beroot/
+  code: https://github.com/ItsHaname/Born2beroot
+  tech: [Rocky Linux, SELinux, LVM, SSH]
+  fr: "Un serveur Linux sécurisé, de zéro : disque chiffré, sudo strict, pare-feu, monitoring, puis WordPress et fail2ban. Le guide complet a son propre site."
+  en: "A secure Linux server from scratch: encrypted disk, strict sudo, firewall, monitoring, then WordPress and fail2ban. The full guide has its own site."
+- section: "1337"
+  nom: "Python Piscine"
+  site: https://itshaname.github.io/python_piscine/
+  code: https://github.com/ItsHaname/python_piscine
+  tech: [Python]
+  encours: true
+  fr: "Les bases et la programmation objet en Python, module par module, avec mes notes sur un site dédié."
+  en: "Python fundamentals and object-oriented programming, module by module, with my notes on a dedicated site."
+
+# ---------- FSSM ----------
+- section: fssm
+  nom: "PiGuard"
+  une: true
+  code: https://github.com/ItsHaname/PiGuard-
+  tech: [Raspberry Pi, Suricata, Python, Machine learning]
+  fr: "Détection d'intrusion pour objets connectés : un pare-feu, l'IDS Suricata et un modèle de machine learning sur un Raspberry Pi 5."
+  en: "Intrusion detection for connected devices: a firewall, the Suricata IDS and a machine learning model on a Raspberry Pi 5."
+- section: fssm
+  nom:
+    fr: "Détection d'intrusion IoT"
+    en: "IoT intrusion detection"
+  code: https://github.com/ItsHaname/Syst-me-de-D-tection-d-Intrusion-IoT
+  tech: [C, ESP32, MQTT, iptables]
+  fr: "Un ESP32 envoie ses mesures, un Raspberry Pi surveille. En cas d'attaque : l'adresse IP est bloquée, une LED s'allume, une alerte part."
+  en: "An ESP32 sends its readings, a Raspberry Pi watches. On attack: the IP is blocked, an LED lights up, an alert goes out."
+- section: fssm
+  nom:
+    fr: "Apriori sur les logs SSH"
+    en: "Apriori on SSH logs"
+  code: https://github.com/ItsHaname/SSH-Log-Mining-Lab
+  tech: [Python, pandas, Streamlit]
+  fr: "Trouver des motifs d'attaque dans des logs SSH avec l'algorithme Apriori, chaque étape étant affichée dans une page Streamlit."
+  en: "Finding attack patterns in SSH logs with the Apriori algorithm, with every step shown in a Streamlit page."
+- section: fssm
+  nom:
+    fr: "Gestion d'hôtel"
+    en: "Hotel management"
+  code: https://github.com/ItsHaname/project_database
+  tech: [SQLite, SQL, Python]
+  fr: "Une base de données relationnelle pour gérer clients, chambres, réservations et évaluations."
+  en: "A relational database to manage guests, rooms, bookings and reviews."
+- section: fssm
+  nom:
+    fr: "Serveur OpenVPN"
+    en: "OpenVPN server"
+  code: https://github.com/ItsHaname/OpenVPN_Serveron_Raspberry-Pi
+  tech: [OpenVPN, Easy-RSA, Raspberry Pi]
+  fr: "Un VPN sur Raspberry Pi 5 avec sa propre autorité de certification, et une comparaison entre AES-128 et AES-256."
+  en: "A VPN on a Raspberry Pi 5 with its own certificate authority, and a comparison of AES-128 and AES-256."
+- section: fssm
+  nom: "Honeypot"
+  code: https://github.com/ItsHaname/honeypot-project
+  tech: [Cowrie, Docker, PostgreSQL]
+  fr: "Un serveur SSH leurre (Cowrie) sous Docker, avec une base PostgreSQL et un jeu de données simulé pour étudier les attaques."
+  en: "A decoy SSH server (Cowrie) in Docker, with a PostgreSQL database and a simulated dataset to study attacks."
+- section: fssm
+  nom:
+    fr: "Jeu du cycliste"
+    en: "Cyclist game"
+  code: https://github.com/ItsHaname/Project_CPP_FSSM
+  tech: [C++, Raylib]
+  fr: "Un jeu 2D : éviter les obstacles, qui arrivent de plus en plus vite. En binôme."
+  en: "A 2D game: dodge obstacles that come faster and faster. Pair project."

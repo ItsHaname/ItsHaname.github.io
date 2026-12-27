@@ -1,33 +1,33 @@
-// Cyberia : langue FR/EN et transition vers les sous-réseaux (sites de projets).
+// Cyberia : langue FR/EN et onglets. Sans JavaScript, tout reste lisible.
 {
-  // Même clé "lang" que le site Born2beroot : même domaine, donc la langue choisie suit d'un site à l'autre.
-  const root = document.documentElement;
-  const btn = document.querySelector(".lang");
-  let lang = "fr";
-  try { lang = localStorage.getItem("lang") || ((navigator.language || "").toLowerCase().startsWith("fr") ? "fr" : "en"); } catch (e) {}
-  const apply = () => {
-    root.lang = lang;
-    btn.textContent = lang === "fr" ? "EN" : "FR";
-    btn.setAttribute("aria-label", lang === "fr" ? "Switch to English" : "Passer en français");
+  const root = document.documentElement, btn = document.querySelector(".langue");
+  // Même clé "lang" que Born2beroot et la Piscine Python : la langue suit d'un site à l'autre.
+  const texte = () => {
+    const fr = root.lang === "fr";
+    btn.textContent = fr ? "EN" : "FR";
+    btn.setAttribute("aria-label", fr ? "Switch to English" : "Passer en français");
   };
-  apply();
+  texte();
   btn.addEventListener("click", () => {
-    lang = lang === "fr" ? "en" : "fr";
-    try { localStorage.setItem("lang", lang); } catch (e) {}
-    apply();
+    root.lang = root.lang === "fr" ? "en" : "fr";
+    try { localStorage.setItem("lang", root.lang); } catch (e) {}
+    texte();
   });
 
-  // Un lien data-jump affiche la petite console de connexion, puis ouvre le site.
-  // Sans JavaScript, c'est un lien normal.
-  const jump = document.querySelector(".jump");
-  const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  document.querySelectorAll("[data-jump]").forEach(a => a.addEventListener("click", e => {
-    if (e.metaKey || e.ctrlKey || e.shiftKey) return; // nouvel onglet : pas d'animation
-    e.preventDefault();
-    jump.hidden = false;
-    jump.querySelector("a").focus();
-    setTimeout(() => { try { location.href = a.href; } catch (err) {} }, calm ? 300 : 1600);
-  }));
-  jump.addEventListener("click", e => { if (e.target === jump) jump.hidden = true; });
-  addEventListener("keydown", e => { if (e.key === "Escape") jump.hidden = true; });
+  // Onglets : un lien #id n'affiche que sa section ; #tout les affiche toutes.
+  const barre = document.querySelector("[data-onglets]");
+  if (barre) {
+    const liens = [...barre.querySelectorAll("a")], ids = liens.map(a => a.hash.slice(1));
+    const montrer = () => {
+      const id = ids.includes(location.hash.slice(1)) ? location.hash.slice(1) : ids[0];
+      liens.forEach(a => a.hash === "#" + id ? a.setAttribute("aria-current", "true") : a.removeAttribute("aria-current"));
+      ids.forEach(i => { const s = document.getElementById(i); if (s) s.hidden = id !== "tout" && i !== id; });
+    };
+    liens.forEach(a => a.addEventListener("click", e => {
+      if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+      e.preventDefault(); history.replaceState(null, "", a.hash); montrer();
+    }));
+    addEventListener("hashchange", montrer);
+    montrer();
+  }
 }

@@ -1,0 +1,22 @@
+---
+layout: default
+title: FSSM
+nav: fssm
+description: "Projets et rapports de Hanane AIT BAH en licence Réseaux et Cybersécurité à la FSSM, Marrakech."
+---
+<div class="large">
+  <div class="entete"><h1>FSSM</h1>
+  <p>{% include t.html fr="Licence Réseaux, Systèmes et Cybersécurité, Faculté des Sciences Semlalia, Université Cadi Ayyad, Marrakech. Mes projets et mes rapports, en libre accès." en="Bachelor's in Networks, Systems and Cybersecurity, Faculty of Sciences Semlalia, Cadi Ayyad University, Marrakech. My projects and reports, free to read." %}</p>
+  <p class="actions"><a class="bouton" href="https://github.com/ItsHaname?tab=repositories">{% include t.html fr="Tous mes dépôts GitHub" en="All my GitHub repositories" %}</a></p></div>
+
+  <div class="onglets" data-onglets>
+    <a href="#projets">{% include t.html fr="Projets" en="Projects" %}</a>
+    {% for m in site.data.cours %}<a href="#{{ m.id }}">{% include t.html fr=m.fr en=m.en %}</a>{% endfor %}
+  </div>
+
+  <section id="projets"><h2>{% include t.html fr="Projets" en="Projects" %}</h2>
+  <div class="liste deux">{% for p in site.data.projets %}{% if p.section == "fssm" %}{% include projet.html p=p %}{% endif %}{% endfor %}</div></section>
+
+  {% for m in site.data.cours %}<section id="{{ m.id }}"><h2>{% include t.html fr=m.fr en=m.en %}</h2>
+  <ul class="rangs">{% for c in m.docs %}<li><a href="{{ c.url }}"><strong>{% include t.html fr=c.fr en=c.en %}</strong><span>{% include t.html fr=c.dfr en=c.den %}</span><em>{% if c.url contains "notion" %}Notion{% else %}Canva{% endif %}</em></a></li>{% endfor %}</ul></section>{% endfor %}
+</div>

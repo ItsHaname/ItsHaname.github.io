@@ -1,0 +1,7 @@
+{% assign p = include.p %}{% if p.nom.fr %}{% assign nfr = p.nom.fr %}{% assign nen = p.nom.en %}{% else %}{% assign nfr = p.nom %}{% assign nen = p.nom %}{% endif %}
+<article class="projet">
+  <h3><a href="{{ p.site | default: p.code }}">{% include t.html fr=nfr en=nen %}</a>{% if p.encours %} <span class="encours">{% include t.html fr="en cours" en="in progress" %}</span>{% endif %}</h3>
+  <p>{% include t.html fr=p.fr en=p.en %}</p>
+  <p class="tech">{% include t.html fr="Technologies :" en="Built with:" %} {{ p.tech | join: ", " }}</p>
+  <p class="liens">{% if p.site %}<a href="{{ p.site }}">{% include t.html fr="Ouvrir le site" en="Open the site" %}</a>{% endif %}<a href="{{ p.code }}">{% include t.html fr="Code sur GitHub" en="Code on GitHub" %}</a></p>
+</article>

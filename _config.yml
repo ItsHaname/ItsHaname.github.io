@@ -1,7 +1,8 @@
-title: "CYBERIA"
-description: "Site personnel — Étudiante en cybersécurité à la FSSM"
+title: "Cyberia"
+description: "Le portfolio de Hanane AIT BAH : projets 1337, licence Réseaux et Cybersécurité à la FSSM, notes TryHackMe et labs."
 baseurl: "" # laisser vide pour GitHub Pages
 url: "https://itshaname.github.io"
 theme: null
 plugins: []
 markdown: kramdown
+exclude: [README.md, logo]

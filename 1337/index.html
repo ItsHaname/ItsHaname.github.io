@@ -1,0 +1,12 @@
+---
+layout: default
+title: "1337"
+nav: "1337"
+description: "Les projets du Common Core de Hanane AIT BAH à 1337, réseau 42."
+---
+<div class="large">
+  <div class="entete"><h1>1337</h1>
+  <p>{% include t.html fr="Mes projets du Common Core, le tronc commun du réseau 42 : programmation en C, administration système et Python." en="My projects from the Common Core, the shared curriculum of the 42 network: C programming, system administration and Python." %}</p>
+  <p class="actions"><a class="bouton" href="https://github.com/ItsHaname/Common-Core">{% include t.html fr="Mon dépôt Common Core" en="My Common Core repository" %}</a></p></div>
+  <div class="liste ligne">{% for p in site.data.projets %}{% if p.section == "1337" %}{% include projet.html p=p %}{% endif %}{% endfor %}</div>
+</div>

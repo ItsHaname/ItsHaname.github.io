@@ -1,0 +1,42 @@
+# Rooms TryHackMe avec mes notes. Une room sans notes ne va pas ici.
+- id: soc
+  fr: "SOC et défense"
+  en: "SOC and defence"
+  rooms:
+    - {nom: "Introduction To Honeypots", img: honey.png, url: "https://www.canva.com/design/DAG-szd4Ha4/FUYHK4XgKzJ9cewGWGoNaw/edit", dfr: "Repérer et étudier une activité malveillante avec des leurres.", den: "Learn about honeypots and how they can be used to detect and analyze malicious activity in a network environment."}
+    - {nom: "Junior Security Analyst Intro", img: anal.png, url: "https://www.canva.com/design/DAG--b-keWE/XOwv2THcEwci6br-HkwYzQ/edit", dfr: "Une journée dans la peau d'un analyste sécurité.", den: "Play through a day in the life of a Security Analyst and experience their everyday duties."}
+    - {nom: "SOC Role in Blue Team", img: soc.png, url: "https://www.canva.com/design/DAG--sYoFjY/MhZHZBlMEOq3M1yUNYSR3Q/edit", dfr: "Les métiers du SOC, à partir de l'analyste L1.", den: "Discover security roles and learn how to advance your SOC career, starting from the L1 analyst."}
+    - {nom: "Humans as Attack Vectors", img: hu.png, url: "https://www.canva.com/design/DAG--7v-mEA/3uK8rfMVrBx5uzCo0pEYsw/edit", dfr: "Pourquoi et comment les attaquants ciblent les personnes.", den: "Why and how attackers target people."}
+    - {nom: "Systems as Attack Vectors", img: hu.png, url: "https://www.canva.com/design/DAG-_zfcGMY/qSU10HYB2cA10WGS2jMgpA/edit", dfr: "Comment les systèmes vulnérables ou mal configurés sont exploités.", den: "How vulnerable and misconfigured systems get exploited."}
+    - {nom: "SOC L1 Alert Triage", img: l1.png, url: "https://www.canva.com/design/DAG_AT1jkTw/FahY6GCaBBjkyqhOBKaWkQ/edit", dfr: "Une méthode pour trier les alertes efficacement.", den: "Learn more about SOC alerts and build a systematic approach to efficiently triaging them."}
+    - {nom: "SOC L1 Alert Reporting", img: l2.png, url: "https://www.canva.com/design/DAG_JsoJXms/AeSRz2hOuRoT2bq4AmFS-A/edit", dfr: "Rapporter et escalader les alertes à haut risque.", den: "Learn how to properly report, escalate, and communicate about high-risk SOC alerts."}
+    - {nom: "SOC Workbooks and Lookups", img: l3.png, url: "https://www.canva.com/design/DAG_JxoRkVI/amTj5_EcQS_3j8cBCar6RQ/edit", dfr: "Les ressources internes qui simplifient le triage.", den: "Discover useful corporate resources to help you structure and simplify L1 alert triage."}
+    - {nom: "First Shift CTF", img: ci.png, url: "https://www.canva.com/design/DAG_Xc-gmfo/AOFWs5p31jWbFQK0bOapIw/edit", dfr: "Un premier service au SOC, en mode CTF.", den: "The first SOC shift won't be that challenging, right?", encours: true}
+    - {nom: "Wireshark: The Basics", img: wire.png, url: "https://www.canva.com/design/DAHAeR33J70/IE6Pnrso3dYY52jyRA1oYQ/edit", dfr: "Analyser des protocoles et des captures PCAP.", den: "Learn the basics of Wireshark and how to analyse protocols and PCAPs."}
+- id: crypto
+  fr: "Cryptographie"
+  en: "Cryptography"
+  rooms:
+    - {nom: "Cryptography Basics", img: crypto1.png, url: "https://www.canva.com/design/DAG-y0eYKzw/5WrIOY1MGnqsIvEns_DpWg/edit", dfr: "Les bases et le chiffrement symétrique.", den: "Learn the basics of cryptography and symmetric encryption."}
+    - {nom: "Public Key Cryptography Basics", img: crypto1.png, url: "https://www.canva.com/design/DAG_DwECttc/dkaItkRUUDpv-RLuiKvvWw/edit", dfr: "RSA et les clés publiques, jusqu'à SSH.", den: "Discover how public key ciphers such as RSA work and explore their role in applications such as SSH."}
+    - {nom: "Introduction to Cryptography", img: cry.png, url: "https://www.canva.com/design/DAG_eLkKork/LcmAn6i4oDlsc39qklPKyw/edit", dfr: "AES, Diffie-Hellman, hachage, PKI et TLS.", den: "Learn about encryption algorithms such as AES, Diffie-Hellman key exchange, hashing, PKI, and TLS."}
+- id: gouv
+  fr: "Gouvernance et métiers"
+  en: "Governance and roles"
+  rooms:
+    - {nom: "Governance & Regulation", img: Gouv.png, url: "https://www.canva.com/design/DAG-9aWxX_E/OMOr6swEWBCkKz3fMkJ6cw/edit", dfr: "Politiques et cadres qui régissent la sécurité.", den: "Explore policies and frameworks vital for regulating cyber security in an organisation."}
+    - {nom: "Security Principles", img: sec.png, url: "https://www.canva.com/design/DAG_dOdT248/qnxPdLoJp4mogljHcgREzQ/edit", dfr: "La triade de la sécurité et les grands modèles.", den: "Learn about the security triad and common security models and principles."}
+    - {nom: "Security Engineer Intro", img: ing.png, url: "https://www.canva.com/design/DAG_boAdx-s/Ka6N7nbz_9HEEUa8KEPL7w/edit", dfr: "Le quotidien d'un ingénieur sécurité.", den: "What does a day in the life of a security engineer look like?"}
+    - {nom: "Identity and Access Management", img: man.png, url: "https://www.canva.com/design/DAG_pGzHXdk/bKGk2bqZ04byurvMZ3arcA/edit", dfr: "Identification, authentification, autorisation.", den: "Learn about identification, authentication, authorisation, accounting, and identity management."}
+    - {nom: "Vulnerability Management", img: vul.png, url: "https://www.canva.com/design/DAG_p2cX7z8/Boj0_ZrC5N4IQPqCsoEtmg/edit", dfr: "Identifier, corriger et rapporter une vulnérabilité.", den: "Learn how to identify, detect, mitigate and report a vulnerability effectively."}
+    - {nom: "Risk Management", img: risk.png, url: "https://www.canva.com/design/DAHAqiiIml0/65HtqhiTowXaQDIjAkvjQQ/edit", dfr: "Cadrer, évaluer, traiter et suivre un risque.", den: "Learn about framing, assessing, responding, and monitoring risk."}
+- id: infra
+  fr: "Systèmes et réseaux"
+  en: "Systems and networks"
+  rooms:
+    - {nom: "Introduction to Docker", img: dock.png, url: "https://www.canva.com/design/DAG-rGFAO3Q/3FW6lGUjPm0yXQBBDkcSKQ/edit", dfr: "Les concepts de base des conteneurs, en pratique.", den: "Learn the basics of Docker containerization, understand core concepts, and get hands-on experience with containers."}
+    - {nom: "Intro to IoT Pentesting", img: iot.png, url: "https://www.canva.com/design/DAG-yGatPVg/TdUJPJGrO0DccBwOh2OtTw/edit", dfr: "Sécurité et tests d'intrusion des objets connectés.", den: "Discover the fundamentals of IoT security and learn penetration testing techniques for Internet of Things devices."}
+    - {nom: "Tor", img: tor1.png, url: "https://www.canva.com/design/DAG_RWdc7CM/UwLs-eRzwx2bmHJa9Osj_g/edit", dfr: "Prendre en main le réseau Tor.", den: "A beginner orienteered guide on using the Tor network"}
+    - {nom: "Secure Network Architecture", img: net.png, url: "https://www.canva.com/design/DAHAGvkUHjw/WaY2s5WSZNgtA6Wd7J9m1w/edit", dfr: "Les bonnes pratiques d'une architecture réseau sûre.", den: "Learn about and implement security best practices for network environments."}
+    - {nom: "Virtualisation Basics", img: vir.png, url: "https://www.canva.com/design/DAHAzw1kY24/RymRpMvXZME69UpfU6BLJw/edit", dfr: "À quoi sert la virtualisation et comment elle isole.", den: "Learn why virtualisation powers modern IT, improving efficiency and safely isolating environments."}
+    - {nom: "OWASP Top 10 2025: IAAA Failures", img: owasp.png, url: "https://www.canva.com/design/DAHA5yh_CRg/baGEylS-AsHKsvPaOBTB2w/edit", dfr: "A01, A07 et A09 : quand identité et accès échouent.", den: "Learn about A01, A07, and A09 in how they related to failures in the applied IAAA model."}

@@ -1,0 +1,17 @@
+---
+layout: default
+title: TryHackMe
+nav: tryhackme
+description: "Les notes de Hanane AIT BAH sur les rooms TryHackMe : SOC, cryptographie, gouvernance, réseaux."
+---
+<div class="large">
+  <div class="entete"><h1>TryHackMe</h1>
+  <p>{% include t.html fr="Mes notes sur les rooms étudiées, classées par thème." en="My notes on the rooms I have studied, sorted by topic." %}</p>
+  <p class="actions"><a class="bouton" href="https://tryhackme.com/api/v2/badges/public-profile?userPublicId=3165378">{% include t.html fr="Mon badge TryHackMe" en="My TryHackMe badge" %}</a></p></div>
+  <div class="onglets" data-onglets="tout">
+    <a href="#tout">{% include t.html fr="Tout" en="All" %}</a>
+    {% for g in site.data.tryhackme %}<a href="#{{ g.id }}">{% include t.html fr=g.fr en=g.en %}</a>{% endfor %}
+  </div>
+  {% for g in site.data.tryhackme %}<section id="{{ g.id }}"><h2>{% include t.html fr=g.fr en=g.en %}</h2>
+  <ul class="rangs rooms">{% for r in g.rooms %}<li><a href="{{ r.url }}"><img src="{{ '/assets/images/' | append: r.img | relative_url }}" alt="" width="48" height="48"><strong>{{ r.nom }}{% if r.encours %} <span class="encours">{% include t.html fr="en cours" en="in progress" %}</span>{% endif %}</strong><span>{% include t.html fr=r.dfr en=r.den %}</span><em>Notes</em></a></li>{% endfor %}</ul></section>{% endfor %}
+</div>

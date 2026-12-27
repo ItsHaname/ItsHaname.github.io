@@ -1,32 +1,40 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>{{ page.title }} - {{ site.title }}</title>
-  <link rel="icon" href="{{ site.favicon_url }}" type="image/png">
-  <link rel="stylesheet" href="{{ '/assets/css/styles.css' | relative_url }}">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{% if page.url == "/" %}Hanane AIT BAH · Cyberia{% else %}{{ page.title }} · Cyberia{% endif %}</title>
+<meta name="description" content="{{ page.description | default: site.description }}">
+<meta property="og:title" content="{% if page.url == "/" %}Hanane AIT BAH · Cyberia{% else %}{{ page.title }} · Cyberia{% endif %}">
+<meta property="og:description" content="{{ page.description | default: site.description }}">
+<meta property="og:image" content="{{ site.url }}/assets/images/hanane.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2312292d'/%3E%3Ctext x='16' y='21.500' font-family='Arial' font-size='14' font-weight='700' fill='%23a9d8d4' text-anchor='middle'%3EHA%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="{{ '/assets/fonts/instrumentsans.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ '/style.css' | relative_url }}?v=10">
+<script>try{document.documentElement.lang=localStorage.getItem("lang")||((navigator.language||"").toLowerCase().startsWith("fr")?"fr":"en")}catch(e){}</script>
 </head>
 <body>
-  <header class="site-header">
-    <div class="container">
-      <h1 class="site-title"><a href="/">{{ site.title }}</a></h1>
-      <nav class="site-nav">
-        <a href="/" {% if page.nav == 'home' %}class="active"{% endif %}>Accueil</a>
-        <a href="/about/me" {% if page.nav == 'about' %}class="active"{% endif %}>About</a>
-        <a href="/fssm/" {% if page.nav == 'fssm' %}class="active"{% endif %}>Path FSSM</a>
-        <a href="/tryhackme/" {% if page.nav == 'tryhackme' %}class="active"{% endif %}>Path TryHackMe</a>
-        <a href="/my-lab/" {% if page.nav == 'my-lab' %}class="active"{% endif %}>My Lab</a>
-      </nav>
-    </div>
-  </header>
-  <main class="container">
-    {{ content }}
-  </main>
-  <footer class="site-footer">
-    <div class="container">
-      <p>© {{ site.time | date: "%Y" }} {{ site.title }} - Étudiante en cybersécurité, FSSM</p>
-    </div>
-  </footer>
+<a class="saut" href="#contenu">{% include t.html fr="Aller au contenu" en="Skip to content" %}</a>
+<header class="haut">
+  <div class="large barre">
+    <a class="marque" href="{{ '/' | relative_url }}">Cyberia</a>
+    <nav aria-label="Menu">
+      <a href="{{ '/' | relative_url }}"{% if page.nav == "home" %} aria-current="page"{% endif %}>{% include t.html fr="Accueil" en="Home" %}</a>
+      <a href="{{ '/1337/' | relative_url }}"{% if page.nav == "1337" %} aria-current="page"{% endif %}>1337</a>
+      <a href="{{ '/fssm/' | relative_url }}"{% if page.nav == "fssm" %} aria-current="page"{% endif %}>FSSM</a>
+      <a href="{{ '/tryhackme/' | relative_url }}"{% if page.nav == "tryhackme" %} aria-current="page"{% endif %}>TryHackMe</a>
+      <a href="{{ '/about/me' | relative_url }}"{% if page.nav == "about" %} aria-current="page"{% endif %}>{% include t.html fr="À propos" en="About" %}</a>
+    </nav>
+    <div class="outils"><button class="langue" type="button">EN</button><a href="https://github.com/ItsHaname">GitHub</a></div>
+  </div>
+</header>
+<main id="contenu">
+{{ content }}
+</main>
+<footer class="bas"><div class="large">
+  <span>Hanane AIT BAH, {{ site.time | date: "%Y" }}</span>
+  <span><a href="https://github.com/ItsHaname">GitHub</a><a href="https://www.linkedin.com/in/hanane-ait-bah-746ba5357/">LinkedIn</a><a href="https://profile.intra.42.fr/users/haait-ba">Intra 42</a></span>
+</div></footer>
+<script src="{{ '/script.js' | relative_url }}?v=10"></script>
 </body>
 </html>

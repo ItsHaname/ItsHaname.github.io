@@ -1,0 +1,22 @@
+# Modules de la page FSSM. Un module = un onglet.
+- id: pentest
+  fr: "Pentest"
+  en: "Pentesting"
+  docs:
+    - {fr: "Introduction au pentest", en: "Introduction to pentesting", url: "https://www.canva.com/design/DAG0FFTnniw/KpzKtnvemjuewYZqvu2X8A/edit", dfr: "Méthodologie, reconnaissance, énumération et scan.", den: "Methodology, reconnaissance, enumeration and scanning."}
+    - {fr: "Techniques avancées", en: "Advanced techniques", url: "https://www.canva.com/design/DAG0qy2YqzQ/GMYMRKT3G8FcuH6YwHJX7Q/edit", dfr: "Exploitation de vulnérabilités et tests d'intrusion.", den: "Exploiting vulnerabilities and intrusion testing."}
+- id: forensique
+  fr: "Forensique"
+  en: "Digital forensics"
+  docs:
+    - {fr: "Fondamentaux", en: "Fundamentals", url: "https://www.canva.com/design/DAG5E81GnQA/LNqmay7NJhE9Pc5vPpUnhQ/edit", dfr: "Investigation numérique et analyse de traces.", den: "Digital investigation and trace analysis."}
+    - {fr: "Disques et mémoire", en: "Disks and memory", url: "https://www.canva.com/design/DAG6WY0kRAM/03lU69-SV6BjsGGo-hg_gg/edit", dfr: "Extraction et récupération de données.", den: "Data extraction and recovery."}
+    - {fr: "Réseau", en: "Network", url: "https://www.canva.com/design/DAG6XokkPs4/roPy1hLp8utJAK4LJiSydA/edit", dfr: "Analyse de trafic et de captures de paquets.", den: "Traffic and packet capture analysis."}
+    - {fr: "Mobile et cloud", en: "Mobile and cloud", url: "https://www.canva.com/design/DAG7uOBeFnQ/qINW15QUJidb-o09qtVdMg/edit", dfr: "Investigation sur mobiles et environnements cloud.", den: "Investigating mobile devices and cloud environments."}
+- id: reseau-cloud
+  fr: "Services réseau et cloud"
+  en: "Network services and cloud"
+  docs:
+    - {fr: "Services réseau", en: "Network services", url: "https://www.canva.com/design/DAG0pZ6QuQA/vkKoGioOfDn00FtOsv0RNw/edit", dfr: "Architecture et configuration des services essentiels.", den: "Architecture and setup of the essential services."}
+    - {fr: "Cloud computing", en: "Cloud computing", url: "https://www.canva.com/design/DAG6GAoNc00/FAmW2mmq-bnaG2CXyoWLug/edit", dfr: "Déploiement et virtualisation.", den: "Deployment and virtualisation."}
+    - {fr: "Serveur Apache2", en: "Apache2 server", url: "https://www.notion.so/m3dh4t/APACHE2-server-2bbf4300eb3580768c80f5a26efdb6ea", dfr: "Installation et sécurisation, pas à pas.", den: "Installing and securing it, step by step."}
