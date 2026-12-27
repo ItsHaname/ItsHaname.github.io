@@ -55,14 +55,6 @@
   en: "Intrusion detection for connected devices: a firewall, the Suricata IDS and a machine learning model on a Raspberry Pi 5."
 - section: fssm
   nom:
-    fr: "Détection d'intrusion IoT"
-    en: "IoT intrusion detection"
-  code: https://github.com/ItsHaname/Syst-me-de-D-tection-d-Intrusion-IoT
-  tech: [C, ESP32, MQTT, iptables]
-  fr: "Un ESP32 envoie ses mesures, un Raspberry Pi surveille. En cas d'attaque : l'adresse IP est bloquée, une LED s'allume, une alerte part."
-  en: "An ESP32 sends its readings, a Raspberry Pi watches. On attack: the IP is blocked, an LED lights up, an alert goes out."
-- section: fssm
-  nom:
     fr: "Apriori sur les logs SSH"
     en: "Apriori on SSH logs"
   code: https://github.com/ItsHaname/SSH-Log-Mining-Lab
