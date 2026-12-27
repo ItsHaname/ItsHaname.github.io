@@ -1,49 +1,16 @@
-// Accueil : les câbles entre la photo et les rubriques, et la démonstration de push_swap.
+// Accueil : les signaux sur les fils électriques, et la démonstration de push_swap.
 {
   const calme = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-  // --- Câbles ---
-  const svg = document.querySelector(".cables"), photo = document.querySelector(".intro img");
-  const cartes = [...document.querySelectorAll(".portes a")], NS = "http://www.w3.org/2000/svg";
-  const el = (nom, attrs) => { const e = document.createElementNS(NS, nom); for (const k in attrs) e.setAttribute(k, attrs[k]); return e; };
-  let cables = [];
-  const tracer = () => {
-    const o = svg.getBoundingClientRect();
-    if (!o.width) return;
-    const p = photo.getBoundingClientRect(), r = photo.offsetWidth / 2;
-    const cx = p.left + p.width / 2 - o.left, cy = p.top + p.height / 2 - o.top;
-    svg.replaceChildren(); cables = [];
-    cartes.forEach((c, i) => {
-      const b = c.getBoundingClientRect(), x = b.left + b.width / 2 - o.left, y = b.top - o.top;
-      const angle = (128 - i * 26) * Math.PI / 180;            // départ réparti sous la photo
-      const sx = cx + Math.cos(angle) * (r - 4), sy = cy + Math.sin(angle) * (r - 4);
-      const creux = Math.max(40, y - sy);
-      const d = `M${sx} ${sy}C${sx + (x - sx) * .12} ${sy + creux * 1.05} ${x} ${y - 84 + i * 8} ${x} ${y - 12}`;
-      const path = el("path", { d, pathLength: 1 });
-      svg.append(path, el("rect", { x: x - 9, y: y - 14, width: 18, height: 14, rx: 3 }));
-      if (!calme) {
-        const signal = el("circle", { r: 6 });
-        signal.style.cssText = `offset-path:path("${d}");offset-rotate:0deg;opacity:0`;
-        svg.append(signal);
-        signal.animate([
-          { offsetDistance: "0%", opacity: 0 }, { opacity: 1, offset: .04 }, { opacity: 1, offset: .38 },
-          { offsetDistance: "100%", opacity: 0, offset: .42 }, { offsetDistance: "100%", opacity: 0 }
-        ], { duration: 6000, delay: 1600 + i * 1100, iterations: Infinity });
-      }
-      cables.push(path);
-    });
-  };
-  cartes.forEach((c, i) => {
-    const allumer = v => () => cables[i] && cables[i].classList.toggle("actif", v);
-    c.addEventListener("mouseenter", allumer(true)); c.addEventListener("mouseleave", allumer(false));
-    c.addEventListener("focus", allumer(true)); c.addEventListener("blur", allumer(false));
+  // --- Signaux qui circulent sur les fils ---
+  if (!calme) document.querySelectorAll(".fil .long").forEach((fil, i) => {
+    if (i % 2) return;
+    const s = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+    s.setAttribute("r", 5); s.setAttribute("class", "signal");
+    s.style.cssText = `offset-path:path("${fil.getAttribute("d")}");offset-rotate:0deg`;
+    fil.parentNode.append(s);
+    s.animate([{ offsetDistance: "0%" }, { offsetDistance: "100%" }], { duration: 11000 + i * 1700, delay: -4000 * i - 5000, iterations: Infinity });
   });
-  // Mesure sans l'animation d'entrée de la photo, qui changerait sa taille.
-  const mesurer = () => { photo.style.animation = "none"; tracer(); photo.style.animation = ""; };
-  mesurer();
-  document.fonts.ready.then(() => { photo.getAnimations().forEach(a => a.finish()); tracer(); });
-  addEventListener("resize", tracer);
-  document.querySelector(".langue").addEventListener("click", tracer);
 
   // --- push_swap : tri radix avec deux piles (pb, pa, ra) ---
   const toile = document.getElementById("tri"), ctx = toile.getContext("2d"), compteur = document.getElementById("ops");
