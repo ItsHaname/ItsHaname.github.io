@@ -29,13 +29,15 @@ img{max-width:100%;height:auto}
 .langue:hover{border-color:var(--encre)}
 
 /* Accueil */
-.ciel{position:relative;background:linear-gradient(#93cbc8,#c4e5e1 78%);display:flex;flex-direction:column}
+.ciel{position:relative;background:linear-gradient(#86c5c4,#bfe2de 52%,#f8dcdd 90%);display:flex;flex-direction:column}
 .paysage{position:absolute;inset:0;height:100%;overflow:visible}
 .ciel{clip-path:inset(0 0 -200px 0)}
 .paysage svg{position:absolute;right:28px;top:0;height:100%;width:auto;overflow:visible}
 .colline{fill:#8cc4c0}
 .fil path{fill:none;stroke:var(--encre)}.fil{stroke-width:1.7}
 .poteau{stroke:var(--encre);fill:var(--encre)}
+.oiseau path{fill:var(--encre);stroke:none}.oiseau .ailes{fill:none;stroke:var(--encre);stroke-width:2.6;stroke-linecap:round;display:none}
+.oiseau.vol .corps{display:none}.oiseau.vol .ailes{display:inline}
 .signal{fill:var(--rose);stroke:var(--encre);stroke-width:2}
 .intro{width:100%;padding-block:268px 84px;position:relative}
 .identite{display:flex;align-items:center;gap:22px}
@@ -140,7 +142,7 @@ main section[id],main .large>section{padding-bottom:56px;scroll-margin-top:90px}
   .haut nav a{min-height:46px}
   .portes{grid-template-columns:1fr 1fr;gap:10px}
   .portes a,.portes a:first-child,.portes a:last-child{border:1px solid var(--trait);border-radius:12px}
-  .ciel{background:linear-gradient(#93cbc8,#c4e5e1 292px,#8cc4c0 293px)}.paysage{height:320px;overflow:hidden;max-width:none}.paysage svg{right:10px}.intro{padding-block:348px 56px}
+  .ciel{background:linear-gradient(#86c5c4,#bfe2de 160px,#f8dcdd 292px,#8cc4c0 293px)}.paysage{height:320px;overflow:hidden;max-width:none}.paysage svg{right:10px}.intro{padding-block:348px 56px}
   .portes{margin-bottom:-90px}.ciel+.bloc{padding-top:170px}
   .vitrine,.vitrine.inverse{grid-template-columns:1fr;gap:26px}.vitrine.inverse .visuel{order:0}
   .moi{grid-template-columns:200px 1fr;gap:36px}.moi img{width:200px}
@@ -149,7 +151,7 @@ main section[id],main .large>section{padding-bottom:56px;scroll-margin-top:90px}
 }
 @media(max-width:680px){
   .large{padding-inline:20px}.haut nav{width:calc(100% + 40px);margin-inline:-20px;padding-inline:6px}
-  .ciel{background:linear-gradient(#93cbc8,#c4e5e1 238px,#8cc4c0 239px)}.paysage{height:260px}.paysage svg{right:-14px}.intro{padding-block:284px 40px}.identite{gap:16px}.identite img{width:84px}
+  .ciel{background:linear-gradient(#86c5c4,#bfe2de 130px,#f8dcdd 238px,#8cc4c0 239px)}.paysage{height:260px}.paysage svg{right:-14px}.intro{padding-block:284px 40px}.identite{gap:16px}.identite img{width:84px}
   .tri canvas{height:260px}.defense{padding:28px 24px}.vitrine{margin-bottom:72px}
   .liste.deux,.deuxcol,.moi{grid-template-columns:1fr}
   .ligne .projet{display:flex}
