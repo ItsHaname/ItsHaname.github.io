@@ -7,30 +7,60 @@ nav: home
 {% assign nfssm = site.data.projets | where: "section", "fssm" | size %}
 {% assign nrooms = 0 %}{% for g in site.data.tryhackme %}{% assign nrooms = nrooms | plus: g.rooms.size %}{% endfor %}
 <section class="ciel">
-  <div class="large">
+  <svg class="cables" aria-hidden="true"></svg>
+  <div class="large intro">
    <img src="{{ '/assets/images/hanane.jpg' | relative_url }}" alt="Hanane AIT BAH" width="480" height="480">
    <div>
-    <h1>Hanane<br>AIT BAH</h1>
+    <h1><span>Hanane</span> <span>AIT BAH</span></h1>
     <p>{% include t.html fr="Réseaux et cybersécurité à la FSSM, informatique à 1337. Ce portfolio présente mes projets, mes rapports et mes notes techniques." en="Networks and cybersecurity at FSSM, computer science at 1337. This portfolio presents my projects, reports and technical notes." %}</p>
     <p class="actions"><a class="bouton" href="{{ '/1337/' | relative_url }}">{% include t.html fr="Voir mes projets" en="See my projects" %}</a><a href="{{ '/about/me' | relative_url }}">{% include t.html fr="À propos" en="About" %}</a></p>
    </div>
   </div>
-</section>
 
-<section class="large portes" aria-label="Rubriques">
+  <nav class="large portes" aria-label="Rubriques">
   <a href="{{ '/1337/' | relative_url }}"><strong>1337</strong><span>{% include t.html fr="Le Common Core de l'école&nbsp;42" en="The 42 Common Core" %}</span><small>{{ n1337 }} {% include t.html fr="projets" en="projects" %}</small></a>
   <a href="{{ '/fssm/' | relative_url }}"><strong>FSSM</strong><span>{% include t.html fr="Projets et rapports de licence" en="Degree projects and reports" %}</span><small>{{ nfssm }} {% include t.html fr="projets" en="projects" %}, {{ site.data.cours.size }} {% include t.html fr="modules" en="modules" %}</small></a>
   <a href="{{ '/tryhackme/' | relative_url }}"><strong>TryHackMe</strong><span>{% include t.html fr="Notes de sécurité, par thème" en="Security notes, by topic" %}</span><small>{{ nrooms }} rooms</small></a>
   <a href="{{ '/about/me' | relative_url }}"><strong>{% include t.html fr="À propos" en="About" %}</strong><span>{% include t.html fr="Parcours, compétences et contact" en="Background, skills and contact" %}</span></a>
+  </nav>
 </section>
 
 <section class="large bloc">
-  <h2>{% include t.html fr="Projets principaux" en="Featured projects" %}</h2>
-  <a class="vedette" href="https://itshaname.github.io/Born2beroot/">
-    <img src="{{ '/assets/images/b2b-apercu.png' | relative_url }}" alt="" width="942" height="660">
-    <span><strong>Born2beroot</strong>
-    <span>{% include t.html fr="Installation et sécurisation d'un serveur Linux : disque chiffré, SELinux, SSH, pare-feu et supervision. Le projet est documenté étape par étape sur son propre site." en="Installing and hardening a Linux server: encrypted disk, SELinux, SSH, firewall and monitoring. The project is documented step by step on its own site." %}</span>
-    <em>{% include t.html fr="Lire le guide" en="Read the guide" %}</em></span>
-  </a>
-  <div class="liste deux">{% for p in site.data.projets %}{% if p.une and p.nom != "Born2beroot" %}{% include projet.html p=p %}{% endif %}{% endfor %}</div>
+  <h2 class="titre">{% include t.html fr="Trois projets à voir" en="Three projects to see" %}</h2>
+
+  <article class="vitrine">
+    <a class="visuel" href="https://itshaname.github.io/Born2beroot/" tabindex="-1" aria-hidden="true"><img src="{{ '/assets/images/b2b-apercu.png' | relative_url }}" alt="" width="942" height="660"></a>
+    <div><h3>Born2beroot</h3>
+    <p>{% include t.html fr="Installation et sécurisation d'un serveur Linux : disque chiffré, SELinux, SSH, pare-feu et supervision. Le projet est documenté étape par étape sur son propre site." en="Installing and hardening a Linux server: encrypted disk, SELinux, SSH, firewall and monitoring. The project is documented step by step on its own site." %}</p>
+    <p class="actions"><a class="bouton" href="https://itshaname.github.io/Born2beroot/">{% include t.html fr="Lire le guide" en="Read the guide" %}</a><a href="https://github.com/ItsHaname/Born2beroot">GitHub</a></p></div>
+  </article>
+
+  <article class="vitrine inverse">
+    <div class="visuel sombre tri">
+      <canvas id="tri" role="img" aria-label="Animation : une liste de nombres triée avec deux piles"></canvas>
+      <p><span id="ops">0</span> {% include t.html fr="opérations" en="operations" %} <button type="button" id="rejouer">{% include t.html fr="Rejouer" en="Replay" %}</button></p>
+    </div>
+    <div><h3>push_swap</h3>
+    <p>{% include t.html fr="Trier une liste avec deux piles et 11 opérations autorisées. Le programme en C choisit entre plusieurs stratégies ; ici, une démonstration du tri radix sur 64 nombres." en="Sorting a list with two stacks and 11 allowed operations. The C program picks between several strategies; this is a demo of the radix sort on 64 numbers." %}</p>
+    <p class="actions"><a class="bouton" href="https://github.com/ItsHaname/push_swap">{% include t.html fr="Voir le code" en="See the code" %}</a></p></div>
+  </article>
+
+  <article class="vitrine">
+    <ol class="visuel sombre defense">
+      <li><strong>{% include t.html fr="Trafic réseau" en="Network traffic" %}</strong><span>{% include t.html fr="Objets connectés et inconnus" en="Connected devices and unknown hosts" %}</span></li>
+      <li><strong>{% include t.html fr="Pare-feu" en="Firewall" %}</strong><span>{% include t.html fr="UFW et iptables filtrent les accès" en="UFW and iptables filter access" %}</span></li>
+      <li><strong>Suricata</strong><span>{% include t.html fr="Neuf règles repèrent les attaques connues" en="Nine rules spot known attacks" %}</span></li>
+      <li><strong>{% include t.html fr="Modèle de machine learning" en="Machine learning model" %}</strong><span>{% include t.html fr="Classe ce que les règles ne voient pas" en="Classifies what the rules miss" %}</span></li>
+      <li><strong>{% include t.html fr="Alerte" en="Alert" %}</strong><span>{% include t.html fr="Suivi en temps réel" en="Real-time monitoring" %}</span></li>
+    </ol>
+    <div><h3>PiGuard</h3>
+    <p>{% include t.html fr="Un Raspberry Pi 5 qui protège un réseau d'objets connectés, avec trois couches de défense successives. Le modèle est entraîné sur le jeu de données TON_IoT." en="A Raspberry Pi 5 that protects a network of connected devices with three successive layers of defence. The model is trained on the TON_IoT dataset." %}</p>
+    <p class="actions"><a class="bouton" href="https://github.com/ItsHaname/PiGuard-">{% include t.html fr="Voir le code" en="See the code" %}</a><a href="{{ '/fssm/' | relative_url }}">{% include t.html fr="Autres projets FSSM" en="More FSSM projects" %}</a></p></div>
+  </article>
 </section>
+
+<section class="contact"><div class="large">
+  <h2>{% include t.html fr="Un stage, un projet, une question ?" en="An internship, a project, a question?" %}</h2>
+  <p class="actions"><a class="bouton clair" href="https://www.linkedin.com/in/hanane-ait-bah-746ba5357/">{% include t.html fr="M'écrire sur LinkedIn" en="Message me on LinkedIn" %}</a><a href="https://github.com/ItsHaname">{% include t.html fr="Voir mon GitHub" en="See my GitHub" %}</a></p>
+</div></section>
+<script src="{{ '/accueil.js' | relative_url }}?v=11" defer></script>
