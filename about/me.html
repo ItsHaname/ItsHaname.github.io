@@ -6,7 +6,10 @@ permalink: /about/me
 description: "Hanane AIT BAH, réseaux et cybersécurité à la FSSM et à 1337."
 ---
 <div class="large moi">
-  <img src="{{ '/assets/images/hanane.jpg' | relative_url }}" alt="Hanane AIT BAH" width="480" height="480">
+  <div class="portrait">
+    <img src="{{ '/assets/images/hanane.jpg' | relative_url }}" alt="Hanane AIT BAH" width="480" height="480">
+    <img class="fleurs" src="{{ '/assets/images/fleurs.svg' | relative_url }}" alt="" width="380" height="380">
+  </div>
   <div>
     <h1>{% include t.html fr="Hanane AIT BAH" en="Hanane AIT BAH" %}</h1>
     <p>{% include t.html fr="Je suis étudiante en réseaux et cybersécurité, avec un intérêt pour la défense : détection d'intrusion, analyse de logs, forensique et sécurisation de serveurs Linux." en="I am a student in networks and cybersecurity, interested in the defensive side: intrusion detection, log analysis, digital forensics and Linux server hardening." %}</p>

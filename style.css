@@ -125,7 +125,8 @@ main section[id],main .large>section{padding-bottom:56px;scroll-margin-top:90px}
 
 /* À propos */
 .moi{display:grid;grid-template-columns:320px 1fr;gap:56px;align-items:center;padding-block:72px}
-.moi img{border-radius:50%;width:320px}
+.portrait{position:relative;width:320px}.portrait img{display:block;width:100%;border-radius:50%}
+.portrait .fleurs{position:absolute;left:0;top:0;width:118.75%;max-width:none;border-radius:0}
 .moi p{margin-top:18px;max-width:36em;font-size:19px}.moi .actions{margin-top:28px;font-size:17px}
 .deuxcol{display:grid;grid-template-columns:1fr 1fr;gap:0 56px}
 .parcours{margin:0}.parcours div{padding:14px 0;border-top:1px solid var(--trait)}
@@ -145,7 +146,7 @@ main section[id],main .large>section{padding-bottom:56px;scroll-margin-top:90px}
   .ciel{background:linear-gradient(#86c5c4,#bfe2de 160px,#f8dcdd 292px,#8cc4c0 293px)}.paysage{height:320px;overflow:hidden;max-width:none}.paysage svg{right:10px}.intro{padding-block:348px 56px}
   .portes{margin-bottom:-90px}.ciel+.bloc{padding-top:170px}
   .vitrine,.vitrine.inverse{grid-template-columns:1fr;gap:26px}.vitrine.inverse .visuel{order:0}
-  .moi{grid-template-columns:200px 1fr;gap:36px}.moi img{width:200px}
+  .moi{grid-template-columns:200px 1fr;gap:36px}.portrait{width:200px}
   .rangs a{grid-template-columns:1fr auto}.rangs a>span{grid-column:1/-1;grid-row:2}
   .rooms a{grid-template-columns:48px 1fr auto}.rooms a>span{grid-column:2/-1}
 }
