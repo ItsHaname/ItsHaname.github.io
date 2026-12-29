@@ -118,6 +118,7 @@ main section[id],main .large>section{padding-bottom:56px;scroll-margin-top:90px}
 .carte .liens a{position:relative;z-index:1}
 /* Notes d'un sujet : textes, blocs, tableaux, réponses */
 .notes>*{max-width:46em}.notes>*+*,.repere>*+*,details>*+*{margin-top:16px}
+.notes>:where([data-l]){margin-top:0}.notes>:where([data-l])>*+*{margin-top:16px}
 .notes h2{margin:56px 0 16px}.notes h3{font-size:20px;margin:36px 0 0}.notes h2+*{margin-top:0}
 .notes strong{color:var(--encre)}.notes ul,.notes ol{margin-bottom:0;padding-left:24px}.notes li+li{margin-top:4px}
 .repere{border:1px solid var(--trait);border-left:5px solid var(--ciel);border-radius:12px;padding:20px 22px 20px 60px;background:var(--carte) no-repeat 20px 21px/26px}
