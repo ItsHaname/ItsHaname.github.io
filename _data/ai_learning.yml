@@ -1,11 +1,8 @@
 # Sujets de l'onglet « AI learning » (page FSSM). Un bloc = une carte.
-# « status » ne s'affiche pas sur la carte : il sert à calculer la barre de progression.
-# status : Learned, In progress ou Next (écrit exactement comme ça)
 # icon : nom d'une icône de _includes/icone-ai.html, et de la page du sujet : fssm/ai/<icon>.md
 # project : nom anglais d'un projet de projets.yml (facultatif)
 
-- status: Learned
-  fr: "Data mining et processus KDD"
+- fr: "Data mining et processus KDD"
   en: "Data mining and the KDD process"
   icon: kdd
   points:
@@ -13,8 +10,7 @@
     - {fr: "Différence et relation entre data mining et KDD.", en: "How data mining and KDD differ and relate."}
     - {fr: "Les différentes étapes du processus KDD et leurs rôles.", en: "The steps of the KDD process and their roles."}
 
-- status: Learned
-  fr: "Qualité des données et prétraitement"
+- fr: "Qualité des données et prétraitement"
   en: "Data quality and preprocessing"
   icon: preprocessing
   points:
@@ -23,8 +19,7 @@
     - {fr: "Normalisation et standardisation.", en: "Normalization and standardization."}
     - {fr: "Gestion des valeurs aberrantes (outliers).", en: "Handling outliers."}
 
-- status: Learned
-  fr: "Règles d'association et motifs fréquents"
+- fr: "Règles d'association et motifs fréquents"
   en: "Association rules and frequent patterns"
   icon: rules
   project: "Apriori on SSH logs"
@@ -34,8 +29,7 @@
     - {fr: "Algorithme Apriori : idée fondamentale et principe de fonctionnement.", en: "Apriori algorithm: the core idea and how it works."}
     - {fr: "Algorithme FP-Growth : principe général et différences avec Apriori.", en: "FP-Growth algorithm: how it works and how it differs from Apriori."}
 
-- status: Learned
-  fr: "Apprentissage non supervisé : clustering"
+- fr: "Apprentissage non supervisé : clustering"
   en: "Unsupervised learning: clustering"
   icon: clustering
   points:
@@ -44,8 +38,7 @@
     - {fr: "Avantages, limites et cas d'utilisation de chaque algorithme.", en: "Strengths, limits and use cases of each algorithm."}
     - {fr: "Méthodes d'évaluation : coefficient de silhouette et méthode du coude (elbow method).", en: "Evaluation: silhouette score and elbow method."}
 
-- status: Learned
-  fr: "Régression"
+- fr: "Régression"
   en: "Regression"
   icon: regression
   points:
@@ -54,8 +47,7 @@
     - {fr: "Arbres de décision pour la régression.", en: "Decision trees for regression."}
     - {fr: "Notions générales sur l'erreur de prédiction.", en: "Basics of prediction error."}
 
-- status: In progress
-  fr: "Classification"
+- fr: "Classification"
   en: "Classification"
   icon: classification
   points:
@@ -64,8 +56,7 @@
     - {fr: "Arbres de décision pour la classification.", en: "Decision trees for classification."}
     - {fr: "Méthodes d'ensemble (ensemble methods) : Random Forest.", en: "Ensemble methods: Random Forest."}
 
-- status: Next
-  fr: "Extraction et sélection des caractéristiques : ACP"
+- fr: "Extraction et sélection des caractéristiques : ACP"
   en: "Feature extraction and selection: PCA"
   icon: pca
   points:
@@ -74,8 +65,7 @@
     - {fr: "Objectifs et intérêt de la réduction de dimensionnalité.", en: "Goals and benefits of dimensionality reduction."}
     - {fr: "Notions de variance expliquée et de composantes principales.", en: "Explained variance and principal components."}
 
-- status: In progress
-  fr: "Évaluation des modèles"
+- fr: "Évaluation des modèles"
   en: "Model evaluation"
   icon: evaluation
   points:

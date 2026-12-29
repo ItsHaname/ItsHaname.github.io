@@ -108,10 +108,7 @@ main section[id],main .large>section{padding-bottom:56px;scroll-margin-top:90px}
 .projet .liens{display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:auto;padding-top:6px;font-weight:600;font-size:16px}
 .encours{display:inline-block;font-size:14px;font-weight:600;letter-spacing:0;background:var(--rose-clair);color:#7d2b3b;padding:1px 10px;border-radius:99px;vertical-align:middle}
 /* FSSM, onglet AI learning */
-#ai-learning h2{margin-bottom:12px}
-.progres{margin:24px 0 32px}.progres label{display:block;margin-bottom:8px;font-weight:600;color:var(--encre)}
-.progres progress{display:block;width:100%;height:14px;appearance:none;border:1px solid var(--trait);border-radius:99px;background:var(--carte);overflow:hidden}
-.progres ::-webkit-progress-bar{background:var(--carte)}.progres ::-webkit-progress-value{background:var(--lien)}.progres ::-moz-progress-bar{background:var(--lien)}
+#ai-learning h2{margin-bottom:12px}#ai-learning h2+p{margin-bottom:28px}
 .sujet{display:flex;align-items:flex-start;gap:12px}.points{margin:0;padding-left:20px}.points li{margin-bottom:4px}.points li::marker{color:var(--lien)}
 .icone{flex:none;fill:none;stroke:var(--encre);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 /* Toute la carte est cliquable : le lien du titre la recouvre */
@@ -119,7 +116,23 @@ main section[id],main .large>section{padding-bottom:56px;scroll-margin-top:90px}
 .carte h3 a:after{content:"";position:absolute;inset:0;border-radius:12px}
 .carte h3 a:focus-visible{outline:0}.carte h3 a:focus-visible:after{outline:3px solid var(--rose);outline-offset:3px}
 .carte .liens a{position:relative;z-index:1}
-.notes>*+*{margin-top:16px}.notes h2+*{margin-top:0}
+/* Notes d'un sujet : textes, blocs, tableaux, réponses */
+.notes>*{max-width:46em}.notes>*+*,.repere>*+*,details>*+*{margin-top:16px}
+.notes h2{margin:56px 0 16px}.notes h3{font-size:20px;margin:36px 0 0}.notes h2+*{margin-top:0}
+.notes strong{color:var(--encre)}.notes ul,.notes ol{margin-bottom:0;padding-left:24px}.notes li+li{margin-top:4px}
+.repere{border:1px solid var(--trait);border-left:5px solid var(--ciel);border-radius:12px;padding:20px 22px 20px 60px;background:var(--carte) no-repeat 20px 21px/26px}
+.repere.picture{background-color:var(--ciel-clair);border-left-color:var(--lien);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2312292d' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='3'/%3E%3Cpath d='M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z'/%3E%3C/svg%3E")}
+.repere.example{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2312292d' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 20l1-5L16 4l4 4L9 19zM13 7l4 4'/%3E%3C/svg%3E")}
+.repere.trap{background-color:var(--rose-clair);border-left-color:var(--rose);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2312292d' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 3 2 20h20zM12 10v4M12 17h.01'/%3E%3C/svg%3E")}
+.repere.check{border-style:dashed;border-left-style:solid;border-left-color:var(--encre);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2312292d' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='m8 12.500 3 3 5-6'/%3E%3C/svg%3E")}
+.repere.remember{margin-top:56px;border:2px solid var(--encre);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2312292d' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 3h12v18l-6-4-6 4z'/%3E%3C/svg%3E")}.repere.remember h2{margin:0 0 16px;font-size:24px}
+.tableau{overflow-x:auto;border:1px solid var(--trait);border-radius:8px;background:var(--carte)}
+.tableau table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:16px}
+.tableau th,.tableau td{padding:10px 14px;text-align:left}.tableau th{color:var(--encre);font-weight:600;background:var(--ciel-clair)}.tableau td{border-top:1px solid var(--trait)}
+.notes summary{display:inline-block;list-style:none;cursor:pointer;background:var(--encre);color:#fff;font-weight:600;font-size:16px;padding:10px 18px;border-radius:8px}
+.notes summary::-webkit-details-marker{display:none}.notes summary:hover{background:var(--lien)}
+details[open]{border:1px solid var(--trait);border-radius:12px;padding:20px 22px;background:var(--carte)}
+@media(max-width:680px){.repere{padding:54px 16px 18px;background-position:16px 18px}}
 /* Le parcours 1337 : les projets accrochés à un même fil */
 .liste.ligne{position:relative;padding:0 0 72px 40px}
 .liste.ligne:before{content:"";position:absolute;left:8px;top:14px;bottom:150px;width:2px;background:var(--encre)}

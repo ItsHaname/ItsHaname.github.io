@@ -21,12 +21,9 @@ description: "Projets et rapports de Hanane AIT BAH en licence Réseaux et Cyber
   {% for m in site.data.cours %}<section id="{{ m.id }}"><h2>{% include t.html fr=m.fr en=m.en %}</h2>
   <ul class="rangs">{% for c in m.docs %}<li><a href="{{ c.url }}"><strong>{% include t.html fr=c.fr en=c.en %}</strong><span>{% include t.html fr=c.dfr en=c.den %}</span><em>{% if c.url contains "notion" %}Notion{% else %}Canva{% endif %}</em></a></li>{% endfor %}</ul></section>{% endfor %}
 
-  {% assign sujets = site.data.ai_learning %}{% assign appris = sujets | where: "status", "Learned" | size %}
+  {% assign sujets = site.data.ai_learning %}
   <section id="ai-learning"><h2 lang="en">AI learning</h2>
   <p>{% include t.html fr="Mes notes et ma progression en data mining et machine learning." en="My notes and progress in data mining and machine learning." %}</p>
-  {% capture total %}{{ sujets | size }}{% endcapture %}{% capture bilanfr %}{{ appris }} sujets appris sur {{ total }}{% endcapture %}{% capture bilanen %}{{ appris }} of {{ total }} topics learned{% endcapture %}
-  <div class="progres"><label for="progres-ai">{% include t.html fr=bilanfr en=bilanen %}</label>
-  <progress id="progres-ai" value="{{ appris }}" max="{{ total }}"></progress></div>
   <div class="liste deux">{% for s in sujets %}
 <article class="projet carte">
   <h3 class="sujet">{% include icone-ai.html nom=s.icon %}<a href="{{ '/fssm/ai/' | append: s.icon | append: '/' | relative_url }}">{{ forloop.index }}. {% include t.html fr=s.fr en=s.en %}</a></h3>
