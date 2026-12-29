@@ -12,6 +12,7 @@ description: "Projets et rapports de Hanane AIT BAH en licence Réseaux et Cyber
   <div class="onglets" data-onglets>
     <a href="#projets">{% include t.html fr="Projets" en="Projects" %}</a>
     {% for m in site.data.cours %}<a href="#{{ m.id }}">{% include t.html fr=m.fr en=m.en %}</a>{% endfor %}
+    <a href="#ai-learning" lang="en">AI learning</a>
   </div>
 
   <section id="projets"><h2>{% include t.html fr="Projets" en="Projects" %}</h2>
@@ -19,4 +20,17 @@ description: "Projets et rapports de Hanane AIT BAH en licence Réseaux et Cyber
 
   {% for m in site.data.cours %}<section id="{{ m.id }}"><h2>{% include t.html fr=m.fr en=m.en %}</h2>
   <ul class="rangs">{% for c in m.docs %}<li><a href="{{ c.url }}"><strong>{% include t.html fr=c.fr en=c.en %}</strong><span>{% include t.html fr=c.dfr en=c.den %}</span><em>{% if c.url contains "notion" %}Notion{% else %}Canva{% endif %}</em></a></li>{% endfor %}</ul></section>{% endfor %}
+
+  {% assign sujets = site.data.ai_learning %}{% assign appris = sujets | where: "status", "Learned" | size %}
+  <section id="ai-learning"><h2 lang="en">AI learning</h2>
+  <p>{% include t.html fr="Mes notes et ma progression en data mining et machine learning." en="My notes and progress in data mining and machine learning." %}</p>
+  {% capture total %}{{ sujets | size }}{% endcapture %}{% capture bilanfr %}{{ appris }} sujets appris sur {{ total }}{% endcapture %}{% capture bilanen %}{{ appris }} of {{ total }} topics learned{% endcapture %}
+  <div class="progres"><label for="progres-ai">{% include t.html fr=bilanfr en=bilanen %}</label>
+  <progress id="progres-ai" value="{{ appris }}" max="{{ total }}"></progress></div>
+  <div class="liste deux">{% for s in sujets %}
+<article class="projet carte">
+  <h3 class="sujet">{% include icone-ai.html nom=s.icon %}<a href="{{ '/fssm/ai/' | append: s.icon | append: '/' | relative_url }}">{{ forloop.index }}. {% include t.html fr=s.fr en=s.en %}</a></h3>
+  <ul class="points">{% for x in s.points %}<li>{% include t.html fr=x.fr en=x.en %}</li>{% endfor %}</ul>{% if s.project %}{% for p in site.data.projets %}{% if p.nom.en == s.project %}
+  <p class="liens"><a href="{{ p.code }}">{% capture lfr %}Mon projet : {{ p.nom.fr }}{% endcapture %}{% capture len %}My project: {{ p.nom.en }}{% endcapture %}{% include t.html fr=lfr en=len %}</a></p>{% endif %}{% endfor %}{% endif %}
+</article>{% endfor %}</div></section>
 </div>

@@ -1,0 +1,11 @@
+---
+layout: default
+---
+{% assign s = site.data.ai_learning | where: "icon", page.sujet | first %}{% assign notes = content | strip %}<div class="large">
+  <div class="entete"><h1>{% include t.html fr=s.fr en=s.en %}</h1>
+  <p class="actions"><a href="{{ '/fssm/#ai-learning' | relative_url }}">{% include t.html fr="Retour à AI learning" en="Back to AI learning" %}</a></p></div>
+  <section><h2>{% include t.html fr="Au programme" en="What it covers" %}</h2>
+  <ul class="points">{% for x in s.points %}<li>{% include t.html fr=x.fr en=x.en %}</li>{% endfor %}</ul></section>
+  <section class="notes"><h2>{% include t.html fr="Mes notes" en="My notes" %}</h2>
+  {% if notes == "" %}<p>{% include t.html fr="Notes à venir." en="Notes coming soon." %}</p>{% else %}{{ content }}{% endif %}</section>
+</div>

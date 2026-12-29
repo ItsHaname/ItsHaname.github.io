@@ -107,6 +107,19 @@ main section[id],main .large>section{padding-bottom:56px;scroll-margin-top:90px}
 .projet .tech{font-size:15px;color:var(--doux)}
 .projet .liens{display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:auto;padding-top:6px;font-weight:600;font-size:16px}
 .encours{display:inline-block;font-size:14px;font-weight:600;letter-spacing:0;background:var(--rose-clair);color:#7d2b3b;padding:1px 10px;border-radius:99px;vertical-align:middle}
+/* FSSM, onglet AI learning */
+#ai-learning h2{margin-bottom:12px}
+.progres{margin:24px 0 32px}.progres label{display:block;margin-bottom:8px;font-weight:600;color:var(--encre)}
+.progres progress{display:block;width:100%;height:14px;appearance:none;border:1px solid var(--trait);border-radius:99px;background:var(--carte);overflow:hidden}
+.progres ::-webkit-progress-bar{background:var(--carte)}.progres ::-webkit-progress-value{background:var(--lien)}.progres ::-moz-progress-bar{background:var(--lien)}
+.sujet{display:flex;align-items:flex-start;gap:12px}.points{margin:0;padding-left:20px}.points li{margin-bottom:4px}.points li::marker{color:var(--lien)}
+.icone{flex:none;fill:none;stroke:var(--encre);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+/* Toute la carte est cliquable : le lien du titre la recouvre */
+.carte{position:relative}.carte:hover{background:var(--ciel-clair)}
+.carte h3 a:after{content:"";position:absolute;inset:0;border-radius:12px}
+.carte h3 a:focus-visible{outline:0}.carte h3 a:focus-visible:after{outline:3px solid var(--rose);outline-offset:3px}
+.carte .liens a{position:relative;z-index:1}
+.notes>*+*{margin-top:16px}.notes h2+*{margin-top:0}
 /* Le parcours 1337 : les projets accrochés à un même fil */
 .liste.ligne{position:relative;padding:0 0 72px 40px}
 .liste.ligne:before{content:"";position:absolute;left:8px;top:14px;bottom:150px;width:2px;background:var(--encre)}

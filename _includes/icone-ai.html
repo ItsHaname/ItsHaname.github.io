@@ -1,0 +1,10 @@
+<svg class="icone" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false">{% case include.nom %}
+{% when "kdd" %}<path d="M3 4h18l-7 8.500V20l-4-2v-5.500z"/>
+{% when "preprocessing" %}<path d="M3 6h9m4 0h5M3 12h3m4 0h11M3 18h11m4 0h3"/><circle cx="14" cy="6" r="2"/><circle cx="8" cy="12" r="2"/><circle cx="16" cy="18" r="2"/>
+{% when "rules" %}<circle cx="9" cy="12" r="6"/><circle cx="15" cy="12" r="6"/>
+{% when "clustering" %}<circle cx="8" cy="8" r="5"/><circle cx="17.500" cy="17" r="3.500"/><path d="M6.500 7h.01M9.500 7h.01M8 10h.01M17.500 17h.01"/>
+{% when "regression" %}<path d="M3 3v18h18M6 17 20 6"/><circle cx="8" cy="11" r="1"/><circle cx="13" cy="15" r="1"/><circle cx="14" cy="7" r="1"/>
+{% when "classification" %}<path d="M12 8v4M6 16v-4h12v4"/><circle cx="12" cy="5.500" r="2.500"/><circle cx="6" cy="18.500" r="2.500"/><circle cx="18" cy="18.500" r="2.500"/>
+{% when "pca" %}<path d="M3 3v18h18M7 17 18 6m-5 0h5v5"/>
+{% when "evaluation" %}<rect x="4" y="3" width="16" height="18" rx="2"/><path d="m8 12.500 3 3 5-6.500"/>
+{% endcase %}</svg>
