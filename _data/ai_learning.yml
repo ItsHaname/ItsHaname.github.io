@@ -1,10 +1,12 @@
 # Sujets de l'onglet « AI learning » (page FSSM). Un bloc = une carte.
 # icon : nom d'une icône de _includes/icone-ai.html, et de la page du sujet : fssm/ai/<icon>.md
+# done : true = la carte affiche « ✓ Done » (facultatif)
 # project : nom anglais d'un projet de projets.yml (facultatif)
 
 - fr: "Data mining et processus KDD"
   en: "Data mining and the KDD process"
   icon: kdd
+  done: true
   points:
     - {fr: "Définition et objectifs du data mining.", en: "Definition and goals of data mining."}
     - {fr: "Différence et relation entre data mining et KDD.", en: "How data mining and KDD differ and relate."}
@@ -41,6 +43,7 @@
 - fr: "Régression"
   en: "Regression"
   icon: regression
+  done: true
   points:
     - {fr: "Différence entre régression et classification.", en: "Regression vs classification."}
     - {fr: "Régression linéaire : principe et interprétation.", en: "Linear regression: how it works and how to read it."}
@@ -50,6 +53,7 @@
 - fr: "Classification"
   en: "Classification"
   icon: classification
+  done: true
   points:
     - {fr: "Classification binaire et multiclasse.", en: "Binary and multiclass classification."}
     - {fr: "Régression logistique.", en: "Logistic regression."}
@@ -59,6 +63,7 @@
 - fr: "Extraction et sélection des caractéristiques : ACP"
   en: "Feature extraction and selection: PCA"
   icon: pca
+  done: true
   points:
     - {fr: "Différence entre extraction et sélection des caractéristiques.", en: "Feature extraction vs feature selection."}
     - {fr: "Principe général de l'ACP (PCA).", en: "How PCA works."}
@@ -68,6 +73,7 @@
 - fr: "Évaluation des modèles"
   en: "Model evaluation"
   icon: evaluation
+  done: true
   points:
     - {fr: "Séparation des données : entraînement et test (train/test split).", en: "Splitting the data: train and test sets."}
     - {fr: "Métriques d'erreur : MAE et RMSE.", en: "Error metrics: MAE and RMSE."}

@@ -26,7 +26,8 @@ description: "Projets et rapports de Hanane AIT BAH en licence Réseaux et Cyber
   <p>{% include t.html fr="Mes notes et ma progression en data mining et machine learning." en="My notes and progress in data mining and machine learning." %}</p>
   <div class="liste deux">{% for s in sujets %}
 <article class="projet carte">
-  <h3 class="sujet">{% include icone-ai.html nom=s.icon %}<a href="{{ '/fssm/ai/' | append: s.icon | append: '/' | relative_url }}">{{ forloop.index }}. {% include t.html fr=s.fr en=s.en %}</a></h3>
+  <h3 class="sujet">{% include icone-ai.html nom=s.icon %}<a href="{{ '/fssm/ai/' | append: s.icon | append: '/' | relative_url }}">{{ forloop.index }}. {% include t.html fr=s.fr en=s.en %}</a></h3>{% if s.done %}
+  <p class="fait" lang="en">✓ Done</p>{% endif %}
   <ul class="points">{% for x in s.points %}<li>{% include t.html fr=x.fr en=x.en %}</li>{% endfor %}</ul>{% if s.project %}{% for p in site.data.projets %}{% if p.nom.en == s.project %}
   <p class="liens"><a href="{{ p.code }}">{% capture lfr %}Mon projet : {{ p.nom.fr }}{% endcapture %}{% capture len %}My project: {{ p.nom.en }}{% endcapture %}{% include t.html fr=lfr en=len %}</a></p>{% endif %}{% endfor %}{% endif %}
 </article>{% endfor %}</div></section>

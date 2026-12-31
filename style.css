@@ -111,6 +111,7 @@ main section[id],main .large>section{padding-bottom:56px;scroll-margin-top:90px}
 #ai-learning h2{margin-bottom:12px}#ai-learning h2+p{margin-bottom:28px}
 .sujet{display:flex;align-items:flex-start;gap:12px}.points{margin:0;padding-left:20px}.points li{margin-bottom:4px}.points li::marker{color:var(--lien)}
 .icone{flex:none;fill:none;stroke:var(--encre);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.fait{align-self:flex-start;font-size:14px;font-weight:600;background:var(--ciel);color:var(--encre);padding:1px 10px;border-radius:99px}
 /* Toute la carte est cliquable : le lien du titre la recouvre */
 .carte{position:relative}.carte:hover{background:var(--ciel-clair)}
 .carte h3 a:after{content:"";position:absolute;inset:0;border-radius:12px}
