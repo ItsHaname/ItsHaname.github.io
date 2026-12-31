@@ -148,10 +148,10 @@ Le nombre de points, c'est le nombre de lignes du tableau.
 | F | 160 | 900 |
 
 <figure style="margin:16px 0 0">
-<svg viewBox="0 0 300 186" role="img" aria-labelledby="arbre-fr-titre arbre-fr-desc" style="display:block;width:100%;max-width:400px;height:auto;font-size:15px;text-anchor:middle;fill:var(--encre)">
+<svg viewBox="0 0 300 186" role="img" aria-labelledby="arbre-fr-titre arbre-fr-desc" style="display:block;width:100%;max-width:400px;height:auto;font-size:15px;text-anchor:middle;fill:var(--encre)">
 <title id="arbre-fr-titre">Arbre de régression : prix d'une maison, en milliers de dirhams</title>
 <desc id="arbre-fr-desc">Question : surface de 100 m² ou moins ? Si oui : 450. Si non : 850.</desc>
-<path d="M150 58 62 142M150 58 238 142" style="fill:none;stroke:var(--encre);stroke-width:1.7"/>
+<path d="M150 58 62 142M150 58 238 142" style="fill:none;stroke:var(--encre);stroke-width:1.7"/>
 <rect x="50" y="2" width="200" height="56" rx="8" style="fill:var(--ciel);stroke:var(--encre);stroke-width:1.5"/><text x="150" y="26" style="font-weight:600">Surface de</text><text x="150" y="46" style="font-weight:600">100 m² ou moins ?</text>
 <rect x="86" y="90" width="40" height="21" style="fill:var(--carte)"/><text x="106" y="105" style="font-weight:500">oui</text><rect x="174" y="90" width="40" height="21" style="fill:var(--carte)"/><text x="194" y="105" style="font-weight:500">non</text>
 <rect x="8" y="142" width="108" height="42" rx="8" style="fill:var(--ciel-clair);stroke:var(--encre);stroke-width:1.5"/><text x="62" y="168" style="font-weight:600">450</text>
@@ -418,10 +418,10 @@ The number of points is the number of rows in the table.
 | F | 160 | 900 |
 
 <figure style="margin:16px 0 0">
-<svg viewBox="0 0 300 186" role="img" aria-labelledby="arbre-en-titre arbre-en-desc" style="display:block;width:100%;max-width:400px;height:auto;font-size:15px;text-anchor:middle;fill:var(--encre)">
+<svg viewBox="0 0 300 186" role="img" aria-labelledby="arbre-en-titre arbre-en-desc" style="display:block;width:100%;max-width:400px;height:auto;font-size:15px;text-anchor:middle;fill:var(--encre)">
 <title id="arbre-en-titre">Regression tree: price of a house, in thousands of dirhams</title>
 <desc id="arbre-en-desc">Question: area of 100 m² or less? If yes: 450. If no: 850.</desc>
-<path d="M150 58 62 142M150 58 238 142" style="fill:none;stroke:var(--encre);stroke-width:1.7"/>
+<path d="M150 58 62 142M150 58 238 142" style="fill:none;stroke:var(--encre);stroke-width:1.7"/>
 <rect x="50" y="2" width="200" height="56" rx="8" style="fill:var(--ciel);stroke:var(--encre);stroke-width:1.5"/><text x="150" y="26" style="font-weight:600">Area of</text><text x="150" y="46" style="font-weight:600">100 m² or less?</text>
 <rect x="86" y="90" width="40" height="21" style="fill:var(--carte)"/><text x="106" y="105" style="font-weight:500">yes</text><rect x="174" y="90" width="40" height="21" style="fill:var(--carte)"/><text x="194" y="105" style="font-weight:500">no</text>
 <rect x="8" y="142" width="108" height="42" rx="8" style="fill:var(--ciel-clair);stroke:var(--encre);stroke-width:1.5"/><text x="62" y="168" style="font-weight:600">450</text>
