@@ -15,6 +15,7 @@
 - fr: "Qualité des données et prétraitement"
   en: "Data quality and preprocessing"
   icon: preprocessing
+  done: true
   points:
     - {fr: "Importance de la qualité des données.", en: "Why data quality matters."}
     - {fr: "Valeurs manquantes, données bruitées et données dupliquées.", en: "Missing values, noisy data and duplicates."}
