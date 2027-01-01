@@ -25,6 +25,7 @@
 - fr: "Règles d'association et motifs fréquents"
   en: "Association rules and frequent patterns"
   icon: rules
+  done: true
   project: "Apriori on SSH logs"
   points:
     - {fr: "Concepts de support, confiance, lift et conviction.", en: "Support, confidence, lift and conviction."}
